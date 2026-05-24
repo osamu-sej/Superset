@@ -15,7 +15,7 @@
 		"jose": "6.2.2"
 	},
 	"devDependencies": {
-		"@cloudflare/workers-types": "4.20260329.1",
+		"@cloudflare/workers-types": "4.20260524.1",
 		"@superset/typescript": "workspace:*",
 		"typescript": "5.9.3",
 		"wrangler": "4.78.0"
